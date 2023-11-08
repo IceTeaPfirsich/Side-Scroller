@@ -2,8 +2,8 @@ using UnityEngine;
 
 public class CameraFollow : MonoBehaviour
 {
-    public Transform player; // Assign the player's Transform in the inspector
-    public Vector3 offset;   // You can change this to set how far back the camera should be from the player
+    [SerializeField] private Transform player; // Assign the player's Transform in the inspector
+    [SerializeField] private Vector3 offset;   // You can change this to set how far back the camera should be from the player
 
     void Update()
     {
