@@ -1,5 +1,7 @@
+using System;
 using System.Collections;
 using System.Collections.Generic;
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class PlayerMovement : MonoBehaviour
@@ -10,7 +12,7 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] private BoxCollider2D groundCheck;
     private Rigidbody2D body;
     private bool isGrounded;
-
+    private bool doubleJump;
     private void Awake()
     {
 
@@ -19,13 +21,14 @@ public class PlayerMovement : MonoBehaviour
     }
     private void Update()
     {
-        // Check if the player is on the ground
-        isGrounded = IsGrounded();
-
+        Console.WriteLine(isGrounded);
         // Jumping with space bar
-        if (isGrounded && Input.GetKeyDown(KeyCode.Space))
+        if ((isGrounded||doubleJump) && Input.GetKeyDown(KeyCode.Space))
         {
             body.velocity = new Vector2(body.velocity.x, jumpForce);
+            doubleJump = isGrounded ? true : false; //If Anweisung 
+            
+            isGrounded = false;
         }
     }
 
@@ -39,15 +42,21 @@ public class PlayerMovement : MonoBehaviour
             transform.localScale = Vector3.one;
         else if (horizontalInput > 0.01f)
             transform.localScale = new Vector3(-1, 1, 1);
-
+        
     }
 
     // Method to check if the player is grounded
-    private bool IsGrounded()
+    private void IsGrounded()
     {
-        // You'll need to implement your logic here to check if the player is grounded
-        // This could be a Physics2D.OverlapCircle() check at the player's feet, for example.
-        return true; // Placeholder for grounded check
+        doubleJump = true;
+        isGrounded = true;
+        
+    }
+
+    private void OnTriggerStay2D(Collider2D collision)
+    {
+        if (collision.gameObject.tag.Equals("Enviroment"))
+        { IsGrounded(); }
     }
 }
 
