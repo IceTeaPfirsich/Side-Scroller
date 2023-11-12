@@ -44,7 +44,11 @@ public class PlayerMovement : MonoBehaviour
             transform.localScale = new Vector3(-1, 1, 1);
         }
     }
+    public void Respawn()
+    {
+        body.position = start.position;
 
+    }
     private void FixedUpdate()
     {
         
