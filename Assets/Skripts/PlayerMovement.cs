@@ -10,6 +10,7 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] private float speed = 5f;
     [SerializeField] private float jumpForce = 10f;
     [SerializeField] private BoxCollider2D groundCheck;
+    [SerializeField] private Transform start; 
     private Rigidbody2D body;
     private bool isGrounded;
     private bool doubleJump;

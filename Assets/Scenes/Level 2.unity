@@ -1511,7 +1511,7 @@ BoxCollider2D:
   m_IsTrigger: 1
   m_UsedByEffector: 0
   m_UsedByComposite: 0
-  m_Offset: {x: 0, y: 0.21681976}
+  m_Offset: {x: 0, y: 0.16202486}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0}
@@ -1522,7 +1522,7 @@ BoxCollider2D:
     adaptiveTiling: 0
   m_AutoTiling: 0
   serializedVersion: 2
-  m_Size: {x: 1.03125, y: 0.43363953}
+  m_Size: {x: 1.03125, y: 0.3240497}
   m_EdgeRadius: 0
 --- !u!4 &650120921 stripped
 Transform:
@@ -5166,6 +5166,7 @@ MonoBehaviour:
   speed: 10
   jumpForce: 15
   groundCheck: {fileID: 729227122}
+  start: {fileID: 0}
 --- !u!4 &1648849127 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 244340459128191781, guid: f1b56338c99bae44fb582b3034648bc0, type: 3}
@@ -5280,6 +5281,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Main Character
       objectReference: {fileID: 0}
+    - target: {fileID: 4708144855874953978, guid: f1b56338c99bae44fb582b3034648bc0, type: 3}
+      propertyPath: m_TagString
+      value: Player
+      objectReference: {fileID: 0}
     - target: {fileID: 5841205652539817081, guid: f1b56338c99bae44fb582b3034648bc0, type: 3}
       propertyPath: m_LocalScale.y
       value: 1.099531
@@ -5288,6 +5293,10 @@ PrefabInstance:
       propertyPath: m_LocalPosition.y
       value: 0.3076
       objectReference: {fileID: 0}
+    - target: {fileID: 7288262889338014593, guid: f1b56338c99bae44fb582b3034648bc0, type: 3}
+      propertyPath: start
+      value: 
+      objectReference: {fileID: 2087252493}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects:
@@ -5932,6 +5941,37 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 7b51376ff9aae694dbc3f515f5737d84, type: 3}
+--- !u!1 &2087252492
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2087252493}
+  m_Layer: 0
+  m_Name: Start
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2087252493
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2087252492}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &2089027672
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -6006,3 +6046,4 @@ SceneRoots:
   - {fileID: 1723335450}
   - {fileID: 922393394}
   - {fileID: 1918421324}
+  - {fileID: 2087252493}
