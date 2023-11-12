@@ -18,7 +18,6 @@ public class PlayerMovement : MonoBehaviour
     {
 
         body = GetComponent<Rigidbody2D>();
-
     }
     private void Update()
     {
